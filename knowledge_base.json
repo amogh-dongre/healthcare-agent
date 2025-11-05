@@ -1,0 +1,39 @@
+{
+  "symptoms": {
+    "fever": {
+      "severity": "moderate",
+      "temperature_range": "100-103°F",
+      "suggestions": [
+        "Rest and stay hydrated",
+        "Take paracetamol 500mg",
+        "Monitor temperature every 4 hours",
+        "Wear light clothing"
+      ],
+      "warning": "If fever exceeds 103°F or lasts more than 3 days, consult a doctor",
+      "emergency": false
+    },
+    "chest_pain": {
+      "severity": "severe",
+      "suggestions": [
+        "SEEK IMMEDIATE MEDICAL ATTENTION",
+        "Call emergency services",
+        "Do not drive yourself"
+      ],
+      "warning": "This is a medical emergency",
+      "emergency": true
+    }
+  },
+  "medications": {
+    "paracetamol": {
+      "dosage": "500-1000mg every 4-6 hours",
+      "max_daily": "4000mg",
+      "uses": ["Fever", "Pain", "Headache"]
+    }
+  },
+  "health_tips": [
+    "Drink 8 glasses of water daily",
+    "Exercise 30 minutes per day",
+    "Get 7-8 hours of sleep",
+    "Eat balanced meals"
+  ]
+}
